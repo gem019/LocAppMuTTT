@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App name. Brand: do not translate. -->
+    <string name="app_name" translatable="false">TripNote</string>
+    <string name="support_email" translatable="false">help@tripnote.example</string>
+
+    <!-- ===================== Home screen ===================== -->
+    <!-- Greeting at the top of the Home screen. %1$s = user's first name. -->
+    <string name="home_greeting">Hola, %1$s!</string>
+    <string name="home_subtitle">Preparado para tu siguiente aventura</string>
+    <string name="home_plan">Planifica un viaje</string>
+    <string name="home_import">Importar reserva</string>
+    <string name="home_count_prefix">tu tienes</string>
+    <string name="home_count_suffix">viajes planeados</string>
+    <!-- Tip below the buttons. "Plan a trip" refers to the button above. -->
+    <string name="home_tip"><![CDATA[Consejo: tap <b>Planifica un viaje</b> para empezar un itinerario nuevo.]]></string>
+    <string name="home_your_trips">Tus viajes</string>
+    <string name="home_empty">Sin viajes</string>
+    <string name="coming_soon">Proximamente</string>
+
+    <!-- Trip type, shown on each trip card. -->
+    <string name="trip_type_city">Ciudad</string>
+    <string name="trip_type_beach">Playa</string>
+    <string name="trip_type_mountain">Montaña</string>
+    <string name="trip_word">viaje</string>
+
+    <!-- Countdown on each trip card. %d = number of days. -->
+    <plurals name="days_left">
+        <item quantity="one">Día restante: %d</item>
+        <item quantity="other">Días restantes: %d</item>
+    </plurals>
+
+    <!-- ===================== Trip screen ===================== -->
+    <string name="trip_dates_label">Fechas:</string>
+    <string name="trip_budget_label">Presupuesto:</string>
+    <!-- %1$s = name of a person, %2$s = destination city. -->
+    <string name="trip_added_by">%1$s ha sido añadido para el viaje a %2$s</string>
+    <string name="trip_reminder">¡No olvides tu pasaporte!</string>
+    <string name="trip_baggage">Antes de hacer la maleta revisa las normas de tu aerolínea.</string>
+    <string name="trip_food">Comida y bebida</string>
+    <string name="trip_where_to_stay">Dónde alojarse</string>
+    <string name="trip_book">Reservar</string>
+    <string name="trip_booked">Solicitud enviada al hotel.</string>
+    <string name="trip_what_to_see">Que ver</string>
+    <string name="status_open">Abrir</string>
+    <string name="trip_delete">Eliminar viaje</string>
+    <string name="trip_empty">Seleccione un viaje en la pestaña de inicio.</string>
+
+    <!-- Confirmation dialog -->
+    <string name="dialog_delete_title">¿Eliminar viaje?</string>
+    <!-- %1$s = destination city -->
+    <string name="dialog_delete_message">Se quitará %1$s y todas sus notas.</string>
+    <string name="dialog_delete_confirm">Eliminar</string>
+    <string name="dialog_cancel">Cancelar</string>
+
+    <!-- ===================== Settings screen ===================== -->
+    <string name="settings_title">Ajustes</string>
+    <string name="settings_backup">Copia de seguridad de las fotos con datos móviles</string>
+    <string name="settings_units">Unidades de distáncia</string>
+    <string-array name="units">
+        <item>Kilómetros</item>
+        <item>Millas</item>
+    </string-array>
+    <string name="settings_language_note">TripNote se adapta al lenguaje de tu dispositivo.</string>
+    <string name="settings_save">Guardar</string>
+    <!-- %1$s = version number, for example 1.0 -->
+    <string name="settings_version">Versión %1$s</string>
+
+    <!-- ===================== Bottom tabs ===================== -->
+    <!-- Bottom tab label. Max. 10 characters. -->
+    <string name="tab_home">Inicio</string>
+    <!-- Bottom tab label. Max. 10 characters. -->
+    <string name="tab_trip">Viaje</string>
+    <!-- Bottom tab label. Max. 10 characters. -->
+    <string name="tab_settings">Ajustes</string>
+</resources>
