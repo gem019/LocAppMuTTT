@@ -13,7 +13,7 @@
     <string name="home_count_prefix">Tienes</string>
     <string name="home_count_suffix">viajes planeados</string>
     <!-- Tip below the buttons. "Plan a trip" refers to the button above. -->
-    <string name="home_tip"><![CDATA[Consejo: tap <b>Planifica un viaje</b> para empezar un itinerario nuevo.]]></string>
+    <string name="home_tip"><Consejo: Pulsa <b>Planifica un viaje</b> para empezar un itinerario nuevo.></string>
     <string name="home_your_trips">Tus viajes</string>
     <string name="home_empty">Sin viajes</string>
     <string name="coming_soon">Próximamente</string>
