@@ -7,16 +7,16 @@
     <!-- ===================== Home screen ===================== -->
     <!-- Greeting at the top of the Home screen. %1$s = user's first name. -->
     <string name="home_greeting">Hola, %1$s!</string>
-    <string name="home_subtitle">Preparado para tu siguiente aventura</string>
+    <string name="home_subtitle">¿Te animas a tu próxima aventura?</string>
     <string name="home_plan">Planifica un viaje</string>
     <string name="home_import">Importar reserva</string>
-    <string name="home_count_prefix">tu tienes</string>
+    <string name="home_count_prefix">Tienes</string>
     <string name="home_count_suffix">viajes planeados</string>
     <!-- Tip below the buttons. "Plan a trip" refers to the button above. -->
     <string name="home_tip"><![CDATA[Consejo: tap <b>Planifica un viaje</b> para empezar un itinerario nuevo.]]></string>
     <string name="home_your_trips">Tus viajes</string>
     <string name="home_empty">Sin viajes</string>
-    <string name="coming_soon">Proximamente</string>
+    <string name="coming_soon">Próximamente</string>
 
     <!-- Trip type, shown on each trip card. -->
     <string name="trip_type_city">Ciudad</string>
@@ -26,22 +26,22 @@
 
     <!-- Countdown on each trip card. %d = number of days. -->
     <plurals name="days_left">
-        <item quantity="one">Día restante: %d</item>
-        <item quantity="other">Días restantes: %d</item>
+        <item quantity="one">%d</item> día restante 
+        <item quantity="other">%d</item> días restantes
     </plurals>
 
     <!-- ===================== Trip screen ===================== -->
     <string name="trip_dates_label">Fechas:</string>
     <string name="trip_budget_label">Presupuesto:</string>
     <!-- %1$s = name of a person, %2$s = destination city. -->
-    <string name="trip_added_by">%1$s ha sido añadido para el viaje a %2$s</string>
+    <string name="trip_added_by">¡Has añadido a %1$s para el viaje a %2$s</string>!
     <string name="trip_reminder">¡No olvides tu pasaporte!</string>
     <string name="trip_baggage">Antes de hacer la maleta revisa las normas de tu aerolínea.</string>
     <string name="trip_food">Comida y bebida</string>
     <string name="trip_where_to_stay">Dónde alojarse</string>
     <string name="trip_book">Reservar</string>
     <string name="trip_booked">Solicitud enviada al hotel.</string>
-    <string name="trip_what_to_see">Que ver</string>
+    <string name="trip_what_to_see">Qué ver</string>
     <string name="status_open">Abrir</string>
     <string name="trip_delete">Eliminar viaje</string>
     <string name="trip_empty">Seleccione un viaje en la pestaña de inicio.</string>
