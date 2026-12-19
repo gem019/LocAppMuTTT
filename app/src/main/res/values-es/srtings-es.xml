@@ -26,8 +26,8 @@
 
     <!-- Countdown on each trip card. %d = number of days. -->
     <plurals name="days_left">
-        <item quantity="one">%d</item> día restante 
-        <item quantity="other">%d</item> días restantes
+        <item quantity="one">%d día restante</item> 
+        <item quantity="other">%d días restantes</item> 
     </plurals>
 
     <!-- ===================== Trip screen ===================== -->
